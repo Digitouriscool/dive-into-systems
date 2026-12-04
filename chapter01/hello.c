@@ -3,7 +3,7 @@
  */
 
 /* C math and I/O libraries */
- #include <math.h>
+#include <math.h>
 #include <stdio.h>
 
 /* main function definition: */
